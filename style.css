@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+.image-1 {
+    width: 60px;
+    height: 40px;
+}
+.bton{
+    padding: 10px;
+    border-radius: 15px;
+    border-width: 0px;
+
+}
+#textcolor {
+    color: #323f4b;
+    font-size: 20px;
+}
+.image-features-1{
+    animation: feature 2s infinite alternate;
+}
+@keyframes feature{
+    0%{
+        transform: rotate(20deg);
+    }
+    100%{
+        transform: rotate(-20deg);
+    }
+    
+}
+.bg-container {
+    height: 100vh;
+    background-size: cover;
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-banner-bg.png");
+    text-align: center;
+}
+
+.heading {
+    font-size: 40px;
+    color: #ffffff;
+}
+
+.button {
+    background-color: #1744a1;
+    color: #ffffff;
+    width: 130px;
+    border-width: 0px;
+}
+.button:hover{
+    transition: transform 1s;
+    transform: scale(1.1);
+}
+.bannerss{
+    animation: banner 1s ease;
+}
+@keyframes banner{
+    0%{
+
+        transform: scale(1.3);
+    }
+    100%{
+       
+    }
+}
+
+.button:hover {
+    color: #1a2137;
+    background-color: #ffffff;
+    
+}
+
+.para-features {
+    color: #7b8794;
+    font-size: 18px;
+}
+
+.heading-features {
+    color: #1f2933;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.main-heading-features {
+    color: #1f2933;
+}
+
+.image-features-1 {
+    width: 60px;
+    height: 60px;
+}
+
+.card-features-1 {
+    text-align: center;
+    margin-top: 16px;
+
+}
+
+span {
+    font-weight: bold;
+    color: #000000;
+    font-style: oblique;
+}
+
+.bg-container-kit {
+    background-color: #f9fbfe;
+
+}
+
+.heading-kit {
+    color: #1f2933;
+    font-size: 35px;
+}
+
+.card-kit-1 {
+
+    text-align: center;
+
+}
+
+.para-kit-1 {
+    color: #323f4b;
+    font-size: 18px;
+    font-weight: 500;
+    padding-top: 10px;
+}
+
+.image-kit-1 {
+    width: 150px;
+    height: 150px;
+}
+
+
+.card-product-1 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-products-headset-img.png");
+    background-size: cover;
+    height: 600px;
+}
+.card-kit-1:hover{
+     transition: transform 1s linear;
+    transform: scale(1.2);
+}
+
+.heading-product {
+    color: #ffffff;
+}
+
+.para-product-1 {
+    color: #ffffff;
+}
+
+.button-product {
+    background-color: transparent;
+    border-color: white;
+    border-width: 1px;
+    border-style: solid;
+    color: #ffffff;
+    width: 130px;
+}
+.button-product:hover{
+    background-color: white;
+    color: black;
+    
+}
+
+.card-product-2 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-products-headset-with-controllers-img.png");
+    background-size: cover;
+    height: 600px;
+
+}
+
+.main-heading-product {
+    color: #1f2933;
+    font-weight: bold;
+}
+
+.button-product-1 {
+    background-color: #1754a1;
+    color: #ffffff;
+
+    margin-top: 20px;
+    padding: 10px;
+    width: 200px;
+}
+.button-product-1:hover{
+    background-color: #ffffff;
+    color: #1754a1;
+}
+
+.button-element-product {
+    text-align: right;
+}
+.img-sec-2{
+    animation: image 5s ;
+}
+@keyframes image{
+    0%{
+        transform: translateX(500px);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+.img-sect{
+    animation: imagesss 5s ;
+}
+@keyframes imagesss{
+    0%{
+        transform: translateX(-500px);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+.virutal{
+    animation: oness 2s ease infinite alternate ;
+}
+@keyframes oness{
+    0%{
+        transform: scale(0.5);
+    }
+    100%{
+        transform: scale(0.8);
+    }
+}
+.heading-blogs {
+    color: #1f2933;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.image-blogs-1 {
+    background-size: cover;
+}
+
+.heading-blogs-1 {
+    font-size: 22px;
+    color: #323f4b;
+}
+
+.para-blogs {
+    color: #959ead;
+    font-size: 16px;
+}
+
+.para-blogs-1 {
+    color: #1744a1;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.card-blogs-1 {
+    border-radius: 10px;
+
+
+}
+.card-blogs-1:hover{
+    transition: transform 1s linear;
+    transform: scale(1.06);
+
+}
+
+.button-blogs {
+    background-color: #1754a1;
+    color: #ffffff;
+    width: 130px;
+    padding: 10px;
+}
+.button-blogs:hover{
+    color: #1754a1;
+    background-color: #ffffff;
+}
+
+.heading-section {
+    color: #1f2933;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.para-section {
+    color: #7b8794;
+    font-size: 18px;
+}
+.card-product-11{
+    animation: product 1s ;
+    animation-delay: 8s;
+}
+@keyframes product{
+    0%{
+        transform: translateY(50px);
+    }
+    100%{
+        transform: translateY((1px));
+    }
+}
+.icon-foot:hover{
+    color: #ffffff;
+}
+.button-section {
+    background-color: #1a2137;
+    color: #ffffff;
+    width: 130px;
+}
+.button-section:hover{
+    background-color: #ffffff;
+    color: #1a2137;
+}
+
+.bg-container-10 {
+    background-image:radial-gradient(#ffffff,#202b36);
+    text-align: center;
+
+}
+
+.heading-contact {
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+
+}
+
+.button-contact {
+    background-color: transparent;
+    color: white;
+    border-color: white;
+    border-width: 2px;
+    border-style: solid;
+}
+.button-contact:hover{
+    background-color: #ffffff;
+    color: black;
+    border-width: #ffffff;
+}
+
+.bg-container-foot {
+    background-color: #19232d;
+    padding: 50px;
+}
+
+.image-foot-1 {
+    width: 130px;
+    height: 90px;
+}
+
+.icon-foot {
+    background-color: #202b36;
+    font-size: 30px;
+    color: #5a7184;
+    border-radius: 50px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.card-foot-1 {
+    color: #5a7184;
+}
+
+.para-foot-1 {
+    color: #5a7184;
+    font-size: 22px;
+}
+
+
+.icon-1 {
+    margin-top: 8px;
+    margin-right: 10px;
+    color: #5a7184;
+}
+
+.card-icon {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.line-foot-1 {
+    color: #ffffff;
+}
+
+.horizontal-line-foot {
+    background-color: #5a7184;
+
+}
